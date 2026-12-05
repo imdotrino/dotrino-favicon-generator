@@ -29,5 +29,8 @@
     "vite-plugin-pwa": "^0.14.0",
     "vue-tsc": "2.2.10",
     "workbox-window": "^6.5.0"
+  },
+  "dotrino": {
+    "site": "favicon"
   }
 }
